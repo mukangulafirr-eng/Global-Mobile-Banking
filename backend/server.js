@@ -27,7 +27,7 @@ try { if (!fs.existsSync(DATA_DIR)) fs.mkdirSync(DATA_DIR, { recursive: true });
 const IS_PERSISTENT = DATA_DIR === '/data';
 
 const ALLOWED_ORIGINS = [
-  'https://global-banking-production-e66e8d9d.up.railway.app',
+  'https://global-mobile-banking-production-dfdc797f.up.railway.app',
   'http://localhost:3000',
   'http://localhost:5173'
 ];
